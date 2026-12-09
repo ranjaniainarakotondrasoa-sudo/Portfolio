@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RanjaLab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <a href="#hero" id="RanjaLab">RanjaLab</a>
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#experience">Experiences</a></li>
+                <li><a href="#experience">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="#work" id="SeemyWork">See my work</a>
+    </header>
+    <main>
+        <section id="hero">
+            <div id="hero_container">
+                <p>SO, I THINK</p>
+                <h1>Normal is <br /> boring.</h1>
+                <p>&copy;RANJANIAINA MATHIEU</p>
+            </div>
+            <a href="#about" class="Swipe">Click here to see more ></a>
+        </section>
+        <section id="about">
+            <div id="about-photo"><img src="photo.png" alt="photo de RANJANIAINA" /></div>
+            <div id="about-container">
+                <h2>Hey,<br />I'm Ranja</h2>
+                <p>A dev with vision, abstraction and creativity ; for people need<br /> to make their ideas to
+                    realisation. <br />My approach is build around brainstorming.</p>
+            </div>
+        </section>
+        <section id="education-and-interest">
+            <div id="education">
+                <ul>
+                    <li><span class="title-education">BEPC</span>:&nbsp;GRADUATED IN 2022</li>
+                    <li><span class="title-education">BACC</span>:&nbsp;GRADUATED IN 2025</li>
+                </ul>
+                <h2>EDUCATION</h2>
+            </div>
+            <div id="interest">
+                <h2>INTERESTS</h2>
+                <ul>
+                    <li><span class="title-interest">READING</span>:&nbsp;FOR DISCOVERING A <br />NEW IDEAS, NEW VISION
+                        AND
+                        PERSPECTIVES.</li>
+                    <li><span class="title-interest">STUDYING</span>:&nbsp;FOR PRECISION, <br />INTELLIGENCE,
+                        ABSTRACTION AND
+                        KNOWLEDGE</li>
+                    <li><span class="title-interest">DESIGN AND ARTS</span>:&nbsp; <br />MY CREATIVE MIND</li>
+                </ul>
+            </div>
+        </section>
+        <section id="work">
+            <div id="work-container">
+                <h2>My recent <br />project</h2>
+                <a href="#article" class="Swipe">Click here to see more ></a>
+            </div>
+            <article id="article">
+                <img src="Logo sans fond.png" alt="Logo NovaTravel" />
+                <p class="menu" id="menu">NovaTravel is a desktop software<br /> designed for travelers
+                    who want to easily find travel destinations at their price, allowing them to discover, visualize and
+                    plan <br />a destination. Developed with HTML, CSS, JavaFX with the aim
+                    <br /> of increasing costumers in the boarding sector.
+                </p>
+                <a href="#0" class="link" id="link">View more ></a>
+            </article>
+            <article id="article2">
+                <h3>ANIMATION 2D</h3>
+                <p class="menu1" id="menu1">ANIMATION 2D is a website designed <br />for everyone, addressing the
+                    problem of publishing animated works and their creation. <br />Developed with HTML, CSS
+                    and JavaScript, it's simply serves as an intermediary between student designers and curious viewers.
+                </p>
+                <a href="#0" class="link1" id="link1">View more ></a>
+            </article>
+
+            <script>
+                const button = document.getElementById('link');
+                const menu = document.getElementById('menu');
+
+                button.addEventListener('click', () => {
+                    menu.classList.toggle('ouvert')
+                });
+
+                const button1 = document.getElementById('link1');
+                const menu1 = document.getElementById('menu1');
+
+                button1.addEventListener('click', () => {
+                    menu1.classList.toggle('ouvert')
+                });
+            </script>
+
+        </section>
+        <footer>
+            <p id="footer_content">Build something <br />different.</p>
+            <p>&copy;RANJANIAINA MATHIEU</p>
+            <div id="footer_container">
+                <div id="experience">
+                    <h2>EXPERIENCES</h2>
+                    <ul>
+                        <li class="contact-content2">UI/UX DESIGN</li>
+                        <li class="contact-content">HTML+ CSS</li>
+                        <li class="contact-content2">MINI SaaS JavaFX</li>
+                    </ul>
+                </div>
+                <div id="essential">
+                    <h2>ESSENTIALS</h2>
+                    <ul>
+                        <li class="contact-content"><a href="#about">ABOUT ME</a></li>
+                        <li class="contact-content2"><a href="#work">WORKS</a>
+                        </li>
+                        <li class="contact-content"><A><a href="#experience">EXPERIENCES</a></li>
+                        <li class="contact-content2"><a href="#about">MY APPROACH</a></li>
+                    </ul>
+                </div>
+                <div id="contact">
+                    <h2>CONTACTS</h2>
+                    <ul>
+                        <li>
+                            <img src="github.jpg" alt="Logo github" />
+                            <span class="contact-content">RanjaLab</span>
+                        </li>
+                        <li>
+                            <img src="facebook.jpg" alt="Logo Facebook" />
+                            <span class="contact-content2">Ranja Niaina</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </main>
+</body>
+
+</html>
