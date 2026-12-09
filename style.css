@@ -163,7 +163,7 @@ nav a {
 
 @font-face {
     font-family: "ClashDisplay";
-    src: url(font/Fonts/OTF/ClashDisplay-Bold.otf);
+    src: url(ClashDisplay-Bold.otf);
 }
 
 h1 {
@@ -433,7 +433,7 @@ h1+p {
 
 @font-face {
     font-family: "Saira";
-    src: url("font/Saira/Saira-VariableFont_wdth\,wght.ttf");
+    src: url("Saira-VariableFont_wdth\,wght.ttf");
 }
 
 #article2 h3 {
